@@ -1,0 +1,143 @@
+.bookingSection {
+  margin: 4rem 2rem 0 2rem; /* removed bottom margin to join with footer */
+  padding: 6rem 2rem;
+  border-radius: 3rem 3rem 0 0; /* removed bottom border radius */
+  /* Relatively darker hue of purple and blue mixed together */
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #2e1065 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 4rem;
+  color: #ffffff;
+}
+
+.contentWrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+}
+
+@media (min-width: 900px) {
+  .contentWrapper {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+}
+
+.leftCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.formContainer {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 2.5rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  height: 100%;
+}
+
+.inputGroup {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #e2e8f0;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus {
+  outline: none;
+  border-color: #a78bfa;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.2);
+}
+
+.inputGroup input::placeholder,
+.inputGroup textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 1rem;
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 0.8rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.submitBtn:hover {
+  background-color: #4f46e5;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.4);
+}
+
+.rightCol {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  min-height: 400px;
+}
+
+/* Embed in a dark blue with light bright violet card */
+.mapCard {
+  width: 100%;
+  height: 100%;
+  border-radius: 1.5rem;
+  background-color: #0f172a; /* dark blue */
+  border: 2px solid #c084fc; /* light bright violet */
+  box-shadow: 0 0 30px rgba(192, 132, 252, 0.5), inset 0 0 20px rgba(192, 132, 252, 0.2);
+  padding: 1.5rem;
+  display: flex;
+}
+
+.mapIframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  opacity: 0.95;
+  transition: opacity 0.3s ease;
+}
+
+.mapCard:hover .mapIframe {
+  opacity: 1;
+}

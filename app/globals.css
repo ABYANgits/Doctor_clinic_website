@@ -24,3 +24,18 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Jotform AI Chatbot Hover Override */
+#JotformAgent-019dcef6bb7d7b99a187ca49d7598453ef22 {
+  transform: scale(0.15) translateY(20%);
+  transform-origin: bottom right;
+  opacity: 0.7;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.3s ease !important;
+  z-index: 90 !important; /* Float just below the WhatsApp button when minimized */
+}
+
+#JotformAgent-019dcef6bb7d7b99a187ca49d7598453ef22:hover {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+  z-index: 200 !important; /* Jump above everything when expanded */
+}
